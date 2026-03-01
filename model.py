@@ -102,14 +102,14 @@ class AIEModel:
         print("\n[1/6] Computing golden reference...")
         self._compute_golden()
 
-        print("\n[2/6] Creating include.h header...")
-        self._generate_include_header()
+        # print("\n[2/6] Creating include.h header...")
+        # self._generate_include_header()
 
-        print("\n[3/6] Generating AIE kernel code...")
-        self._generate_kernels()
+        # print("\n[3/6] Generating AIE kernel code...")
+        # self._generate_kernels()
 
-        print("\n[4/6] Generating graph connections...")
-        self._generate_graph()
+        # print("\n[4/6] Generating graph connections...")
+        # self._generate_graph()
 
         print("\n[5/6] Compiling and simulating...")
         self._run_simulation()
